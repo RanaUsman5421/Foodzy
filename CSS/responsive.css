@@ -1,0 +1,322 @@
+
+@media screen and (max-width: 500px) {
+    /* Navbar Responsive Design */
+    .nav-1{
+        padding: 10px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .nav-1 img{
+        width: 40px;
+        height: auto;
+    }
+    .nav-1 ul{
+        display: none;
+    }
+    
+    .nav-2{
+        padding: 10px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo-container img{
+        width: 50px;
+        height: auto;
+    }
+    .logo-container h2{
+        font-size: 20px;
+    }
+    .icons-container span{
+        display: none;
+    }
+    .icons-container i{
+        font-size: 1.2rem;
+        margin-left: 10px;
+    }
+    .nav-2 .search-container{
+        display: none;
+    }
+
+    /* Hero Section Responsive Design */
+
+    section{
+        height: 200px;
+    }
+    .chick-img{
+        position: absolute;
+        right: 0;
+    }
+    .hero-button-container{
+        bottom: 6%;
+        left: 6%;
+    }
+
+    .hero-button-container i{
+        font-size: 0.6rem;
+        padding: 13px 0px;
+        width: 30px;
+    }
+    .hero-button-container button{
+        padding: 10px 10px;
+        font-size: 0.6rem;
+    }
+
+    .hero-social-container{
+        display: none;
+    }
+
+    .chick-img img{
+        width: 150px;
+        height: auto;
+    }
+
+
+    /* Categrories Section Responsive Design */
+   .categories{
+    padding: 10px 10px;
+   }
+    
+   .categories-container{
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+   }
+
+   .categories-container .single-category-container{
+    width: 45%;
+   }
+
+   /* Best Sellers Section Responsive Design */
+
+    .bestSales{
+     padding: 10px 10px;
+    }
+   .bestSales-heading h2{
+    font-size: 2rem;
+   }
+   .bestSales-heading{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+   }
+   .bestSales div span{
+    font-size: 0.6rem;
+   }
+
+   .bestSales-main{
+    flex-direction: column;
+   }
+   .bestSales-main-img{
+    width: 100%;
+    height: 150px;
+    padding: 10px 20px;
+   }
+
+   .bestSales-main-img p{
+    font-size: 1.9rem;
+   }
+
+    .bestSales-main-img button{
+        bottom: 10px;
+    }
+
+    .products-container{
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .product-container{
+        width: 48%;
+        margin-bottom: 20px;
+        gap: 10px;
+    }
+
+    .product-container button{
+        padding: 4px 5px;
+    }
+
+    /* Dishes Section Responsive Design  */
+    .special-dishes{
+        padding: 10px 10px;
+    }
+
+    .special-dishes .dishes-text{
+        text-align: center;
+        font-size: 1.1rem;
+    }
+
+    .dishes-heading{
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    .dishes-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dish-container{
+        width: 90%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    /* Choose us section responsive design  */
+    .choose-us{
+        padding: 10px 10px;
+    }
+
+    .choose{
+        flex-direction: column;
+    }
+
+    .choose-img{
+        width: 100%;
+        margin-top: 20px;
+    }
+    .choose-img img{
+        width: 100%;
+        height: 200px;
+    }
+
+    .choose-detail{
+        margin-top: 20px;
+    }
+
+    .choose-div .choose-div-detail h2{
+        font-size: 1rem;
+    }
+    .choose-detail h2{
+        font-size: 1.9rem;
+    }
+    .choose-detail{
+        width: 100%;
+    }
+    
+
+    /* Newsletter Section Responsive Design  */
+
+    .news-letter{
+        padding: 10px 10px;
+    }
+
+    .news-letter-bg{
+        width: 100%;
+        height: 200px;
+        background-size: cover;
+    }
+
+    .news-letter-detail h2{
+        font-size: 0.9rem;
+    }
+
+    .news-letter-detail p{
+        font-size: 0.7rem;
+    }
+
+    .news-letter-input{
+        width: 90%;
+        display: flex;
+        align-items: center;
+        margin-top: 40px;
+    }
+
+    .news-letter-input input{
+        width: 55%;
+        padding: 10px;
+        font-size: 0.7rem;
+    }
+
+    /* Labels responsive design  */
+    .labels{
+        padding: 10px 10px;
+    }
+    
+    .label{
+        width: 100%;
+    }
+    .labels-container{ 
+        flex-wrap: wrap;
+        justify-content: center;
+     }
+
+
+    /* Deals of the Day Section Responsive Design  */
+    .deals{
+        padding: 10px 10px;
+    }
+
+    .deals-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .deals-heading{
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    .deal-container{
+        width: 90%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .deal-container .deal-name{
+        font-size: 1rem;
+        text-align: left;
+    }
+
+    .rating{
+        width: 40%;
+    }
+
+    .by-food{
+        text-align: left;
+    }
+
+
+
+    /* Footer Responsive Design */
+    .footer-main{
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        padding: 0px;
+        gap: 0px;
+    }
+
+    .footer-1{
+        padding: 10px;
+    }
+
+
+
+    /* FAQ Responsive Design */
+    .faq{
+        padding: 10px 5px;
+    }
+
+    .faq .faq-main{
+        flex-direction: column;
+        padding: 10px;
+    }
+    .faq-main .faq-img{
+        width: 100%;
+    }
+
+    .faq-div{
+        padding: 0px;
+    }
+    .faq-questions{
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        padding: 0px;
+        margin-top: 20px;
+    }
+
+    .faq h2{
+        text-align: center;
+        padding: 10px;
+    }
+}
